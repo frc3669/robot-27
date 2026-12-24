@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.6116100178890873,
+        "y": 6.00638640429338
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.3255277280858673,
+        "y": 6.99613595706619
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.0616457960644006,
+        "y": 7.369320214669052
+      },
+      "prevControl": {
+        "x": 1.5040071556350623,
+        "y": 7.14216457960644
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "BlueTrenchTop"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.4358288770053483,
+      "rotationDegrees": 13.904931229655801
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [
+    {
+      "fieldPosition": {
+        "x": 0.4,
+        "y": 5.5
+      },
+      "rotationOffset": 0.0,
+      "minWaypointRelativePos": 0.25,
+      "maxWaypointRelativePos": 0.75,
+      "name": "Point Towards Zone"
+    }
+  ],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 1.363927531602926
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

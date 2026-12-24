@@ -1,0 +1,37 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "named",
+          "data": {
+            "name": "Intake DEPLOY"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "TopEnd ON"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "BlueHub-BDepot"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "BDepot-BTTop"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
